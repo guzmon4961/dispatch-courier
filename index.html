@@ -113,6 +113,7 @@
             margin-bottom: 10px;
             padding-left: 20px;
             position: relative;
+            font-size: 0.95rem;
         }
 
         .services-list li::before {
@@ -254,10 +255,43 @@
         </div>
     </section>
 
-    <section class="container" id="onboard">
+    <!-- NEW SECTION ADDED HERE -->
+    <section class="container" style="padding-top: 0;">
+        <h2 style="text-align: center; font-size: 2rem;">Scope of Service & Legal Limitations</h2>
+        <p style="text-align: center; margin-top: 10px; color: var(--text-light); max-width: 800px; margin-left: auto; margin-right: auto;">To ensure complete transparency and eliminate conflict, please review our operational guidelines as your Independent Service Provider.</p>
+        
+        <div class="grid">
+            <div class="card" style="border-left-color: var(--accent-color);">
+                <h3>1. Primary Dispatcher Services</h3>
+                <ul class="services-list">
+                    <li><strong>Load Sourcing & Negotiation:</strong> Searching load boards and negotiating rates based on your criteria.</li>
+                    <li><strong>Paperwork Handling:</strong> Completing broker packets and executing Rate Confirmations upon your approval.</li>
+                    <li><strong>Invoicing Assistance:</strong> Submitting signed POD documents to brokers for quick payment.</li>
+                </ul>
+            </div>
+            <div class="card" style="border-left-color: var(--accent-color);">
+                <h3>2. Independent Service Provider</h3>
+                <ul class="services-list">
+                    <li><strong>Not a Broker:</strong> We act strictly as an administrative liaison, not a freight broker or motor carrier.</li>
+                    <li><strong>Final Load Approval:</strong> We never legally execute a rate confirmation without your explicit prior approval.</li>
+                    <li><strong>Non-Exclusive:</strong> You retain the absolute right to decline any load offered without penalty.</li>
+                </ul>
+            </div>
+            <div class="card" style="border-left-color: var(--accent-color);">
+                <h3>3. Exclusions of Liability</h3>
+                <ul class="services-list">
+                    <li><strong>No Equipment Liability:</strong> We assume zero liability for vehicle maintenance, DOT compliance, or traffic violations.</li>
+                    <li><strong>No Cargo Liability:</strong> The Carrier assumes 100% responsibility for cargo securement, damage, loss, or theft.</li>
+                    <li><strong>Anti-Double-Brokering:</strong> We exclusively book for your designated trucks and never re-broker freight.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="onboard" style="padding-top: 0;">
         <div class="form-section">
             <h2 style="margin-bottom: 10px;">Carrier Onboarding Form</h2>
-            <p style="margin-bottom: 20px; color: var(--text-light);">Submit your company details below to start receiving load options in your preferred lanes.</p>
+            <p style="margin-bottom: 20px; color: var(--text-light);">Submit your company details below to start receiving load options in your preferred lanes. By submitting this form, you agree to the Scope of Service guidelines above.</p>
             
             <form action="https://formsubmit.co/jerry.jr3693@icloud.com" method="POST">
                 <input type="hidden" name="_subject" value="New Dispatch Carrier Application!">
