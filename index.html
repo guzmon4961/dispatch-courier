@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Streets Are Hungry LLC | Independent Truck Dispatching</title>
+    <style>
+        :root {
+            --primary-color: #111111;
+            --accent-color: #ff6b00;
+            --light-bg: #f8f9fa;
+            --text-dark: #222222;
+            --text-light: #666666;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--white);
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .cta-btn {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #e05e00;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: var(--white);
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #dddddd;
+        }
+
+        .container {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: var(--light-bg);
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        .services-list {
+            list-style: none;
+        }
+
+        .services-list li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .services-list li::before {
+            content: "✓";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .rates-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .rates-table th, .rates-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .rates-table th {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        .form-section {
+            background-color: var(--light-bg);
+            border-radius: 8px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: #888888;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">THE STREETS ARE HUNGRY <span>LOGISTICS</span></div>
+        <a href="#onboard" class="cta-btn">Start Dispatching</a>
+    </header>
+
+    <section class="hero">
+        <h1>Stop Sitting Empty. Keep Your Wheels Turning.</h1>
+        <p>Professional, high-volume truck dispatching for independent owner-operators. We negotiate top-dollar DAT market rates, handle back-office paperwork, and keep your truck profitable.</p>
+        <a href="#onboard" class="cta-btn">Get Dispatched Today</a>
+    </section>
+
+    <section class="container">
+        <h2 style="text-align: center; font-size: 2rem;">Why Partner With Us?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Top Market Rates</h3>
+                <p>We leverage real-time DAT analytics to negotiate maximum rate-per-mile contracts with verified brokers. No low-ball rates.</p>
+            </div>
+            <div class="card">
+                <h3>Full Back-Office Support</h3>
+                <p>From setup packets and rate confirmations to broker invoicing and route management, we handle the headache so you drive.</p>
+            </div>
+            <div class="card">
+                <h3>You Control The Lane</h3>
+                <p>100% driver independence. You retain final approval on every destination, lane, and payout rate before we lock in the load.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" style="background-color: var(--light-bg); border-radius: 8px;">
+        <h2>Simple Transparent Pricing</h2>
+        <p style="margin-top: 10px; color: var(--text-light);">No hidden monthly subscriptions or long-term lock-ins. You only pay when your truck gets paid.</p>
+        <table class="rates-table">
+            <thead>
+                <tr>
+                    <th>Service Plan</th>
+                    <th>Fee Structure</th>
+                    <th>Included Features</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Full Dispatch Package</strong></td>
+                    <td><strong>8% Flat Fee</strong> (per gross load)</td>
+                    <td>DAT Load Booking, Broker Rate Negotiation, Carrier Packet Setup, Rate Confirmations, & Invoicing Support</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="container">
+        <h2>Equipment & Requirements</h2>
+        <div class="grid">
+            <div class="card" style="border-left-color: var(--primary-color);">
+                <h3>Equipment We Dispatch</h3>
+                <ul class="services-list">
+                    <li>High-Roof Sprinter Vans & Cargo Vans</li>
+                    <li>16ft - 26ft Box Trucks (Dock High / Ramp)</li>
+                    <li>Hotshots & Flatbeds</li>
+                    <li>Dry Vans</li>
+                </ul>
+            </div>
+            <div class="card" style="border-left-color: var(--primary-color);">
+                <h3>Carrier Onboarding Requirements</h3>
+                <ul class="services-list">
+                    <li>Active MC/USDOT Authority</li>
+                    <li>Certificate of Insurance ($100k Cargo / $1M Liability)</li>
+                    <li>Signed W-9 Form</li>
+                    <li>Active DAT One seat or secondary user login</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="onboard">
+        <div class="form-section">
+            <h2 style="margin-bottom: 10px;">Carrier Onboarding Form</h2>
+            <p style="margin-bottom: 20px; color: var(--text-light);">Submit your company details below to start receiving load options in your preferred lanes.</p>
+            
+            <form action="https://formsubmit.co/jerry.jr3693@icloud.com" method="POST">
+                <input type="hidden" name="_subject" value="New Dispatch Carrier Application!">
+                <input type="hidden" name="_captcha" value="false">
+                
+                <div class="form-group">
+                    <label for="company">Company / LLC Name</label>
+                    <input type="text" id="company" name="Company Name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mc_dot">MC # or USDOT #</label>
+                    <input type="text" id="mc_dot" name="MC_DOT Number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="Phone Number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="equipment">Equipment Type</label>
+                    <select id="equipment" name="Equipment Type" required>
+                        <option value="High-Roof Sprinter / Cargo Van">High-Roof Sprinter / Cargo Van</option>
+                        <option value="Box Truck (16ft-26ft)">Box Truck (16ft - 26ft)</option>
+                        <option value="Hotshot / Flatbed">Hotshot / Flatbed</option>
+                        <option value="Dry Van">Dry Van</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="lanes">Preferred Operating Lanes / Regions</label>
+                    <textarea id="lanes" name="Preferred Lanes" rows="3" placeholder="e.g., Midwest Regional, Columbus to Atlanta, OTR Nationwide"></textarea>
+                </div>
+
+                <button type="submit" class="cta-btn" style="width: 100%; border: none; cursor: pointer; font-size: 1.1rem;">Submit Carrier Application</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Streets Are Hungry LLC. All Rights Reserved.</p>
+        <p>Direct Contact: (740) 564-2852 | <a href="mailto:jerry.jr3693@icloud.com">jerry.jr3693@icloud.com</a></p>
+    </footer>
+
+</body>
+</html>
